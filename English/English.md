@@ -1,3 +1,0 @@
-# English
-
-IB English notes.
