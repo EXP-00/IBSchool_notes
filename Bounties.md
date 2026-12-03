@@ -3,13 +3,12 @@ no cost too great
 
 entertainment only after tasks of the day
 ## tasks of the day in order
-- [ ] mr.jarret
-- [ ] dr.hill
 - [ ] read chapter 5
 - [ ] coding
 - [ ] scholarship
 
 ## School
+- [ ] consider MUN
 - [ ] chinese essay
 - [ ] read chronicles
       
