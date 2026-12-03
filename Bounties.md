@@ -6,6 +6,7 @@ entertainment only after tasks of the day
 - [ ] read chapter 5
 - [ ] coding
 - [ ] scholarship
+- [ ] powerpoint
 
 ## School
 - [ ] consider MUN
