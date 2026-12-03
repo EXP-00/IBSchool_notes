@@ -7,7 +7,7 @@ entertainment only after tasks of the day
 - [ ] dr.hill
 - [ ] read chapter 5
 - [ ] coding
-- [ ] 
+- [ ] scholarship
 
 ## School
 - [ ] chinese essay
