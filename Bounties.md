@@ -22,6 +22,7 @@ entertainment only after tasks of the day
 - [ ] expertise next part 
 
 ## Portfolio
+- [ ] investigate SAT
 
 ## Code
 - [ ] add tutorial
