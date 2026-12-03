@@ -4,15 +4,14 @@ no cost too great
 entertainment only after tasks of the day
 ## tasks of the day in order
 - [ ] mr.jarret
-- [ ] read chapter 2
-- [x] go find ms.Healey for feedback
+- [ ] dr.hill
+- [ ] read chapter 5
+- [ ] coding
+- [ ] 
 
 ## School
 - [ ] chinese essay
-- [x] physics worksheet HL
-- [ ] read chapter 2
-- [x] go find mr.arora
-- [x] go find ms.Healey for feedback
+- [ ] read chronicles
       
 #### Chinese
 - [ ] record letters p1
